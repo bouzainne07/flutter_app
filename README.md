@@ -22,3 +22,5 @@ samples, guidance on mobile development, and a full API reference.
 <!-- commit 1: Initial project setup and configuration -->
 
 <!-- commit 2: Add Firebase integration -->
+
+<!-- commit 3: Implement user authentication screen -->
