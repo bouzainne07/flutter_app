@@ -24,3 +24,5 @@ samples, guidance on mobile development, and a full API reference.
 <!-- commit 2: Add Firebase integration -->
 
 <!-- commit 3: Implement user authentication screen -->
+
+<!-- commit 4: Add home page UI components -->
