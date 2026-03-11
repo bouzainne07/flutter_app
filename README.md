@@ -28,3 +28,5 @@ samples, guidance on mobile development, and a full API reference.
 <!-- commit 4: Add home page UI components -->
 
 <!-- commit 5: Fix navigation routing issues -->
+
+<!-- commit 6: Add splash screen and app theme -->
