@@ -36,3 +36,5 @@ samples, guidance on mobile development, and a full API reference.
 <!-- commit 8: Add profile page layout -->
 
 <!-- commit 9: Connect Firebase Firestore database -->
+
+<!-- commit 10: Add bottom navigation bar -->
