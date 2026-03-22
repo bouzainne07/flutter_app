@@ -38,3 +38,5 @@ samples, guidance on mobile development, and a full API reference.
 <!-- commit 9: Connect Firebase Firestore database -->
 
 <!-- commit 10: Add bottom navigation bar -->
+
+<!-- commit 11: Implement dark mode support -->
