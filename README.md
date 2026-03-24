@@ -40,3 +40,5 @@ samples, guidance on mobile development, and a full API reference.
 <!-- commit 10: Add bottom navigation bar -->
 
 <!-- commit 11: Implement dark mode support -->
+
+<!-- commit 12: Fix responsive layout on small screens -->
