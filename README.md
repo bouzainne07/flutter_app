@@ -46,3 +46,5 @@ samples, guidance on mobile development, and a full API reference.
 <!-- commit 13: Add push notifications support -->
 
 <!-- commit 14: Implement search functionality -->
+
+<!-- commit 15: Add loading animations and spinners -->
