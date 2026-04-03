@@ -50,3 +50,5 @@ samples, guidance on mobile development, and a full API reference.
 <!-- commit 15: Add loading animations and spinners -->
 
 <!-- commit 16: Fix authentication token refresh bug -->
+
+<!-- commit 17: Add settings page -->
