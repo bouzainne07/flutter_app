@@ -52,3 +52,5 @@ samples, guidance on mobile development, and a full API reference.
 <!-- commit 16: Fix authentication token refresh bug -->
 
 <!-- commit 17: Add settings page -->
+
+<!-- commit 18: Improve app performance and optimization -->
