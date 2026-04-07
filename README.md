@@ -54,3 +54,5 @@ samples, guidance on mobile development, and a full API reference.
 <!-- commit 17: Add settings page -->
 
 <!-- commit 18: Improve app performance and optimization -->
+
+<!-- commit 19: Add unit tests for core functions -->
