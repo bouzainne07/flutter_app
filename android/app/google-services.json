@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "474913679820",
+    "project_id": "mon-sirh-mobile-e148a",
+    "storage_bucket": "mon-sirh-mobile-e148a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:474913679820:android:9b072f66a548844d5e5569",
+        "android_client_info": {
+          "package_name": "com.example.flutter_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUiF2b3fLDrZB3iCY3kiTjOa5cjHepMAQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
